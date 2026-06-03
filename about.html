@@ -18,10 +18,13 @@
         <section class="page-hero page-hero--rich" data-page-hero></section>
 
         <section class="section section--founder" id="founder">
-            <div class="container about__grid about__grid--founder">
-                <div class="about__media reveal-left">
-                    <img class="about__image" src="assets/founder.png" alt="Muhammad Hurrara — Founder" width="400" height="500" loading="eager" onerror="this.onerror=null;this.src='assets/founder.svg';">
-                </div>
+            <div class="container about__grid about__grid--profile">
+                <figure class="about__media reveal-left">
+                    <picture>
+                        <source srcset="assets/founder.png" type="image/png">
+                        <img class="about__image" src="assets/founder.svg" alt="Muhammad Hurrara — Founder" width="280" height="350" loading="eager">
+                    </picture>
+                </figure>
                 <div class="about__content reveal-right">
                     <span class="section__eyebrow">Founder</span>
                     <h2 class="section__title section__title--left">Innovation, Quality, and Customer Focus</h2>
@@ -40,14 +43,18 @@
             </div>
         </section>
 
-        <section class="section section--gray section--founder" id="cofounder">
-            <div class="container about__grid about__grid--founder about__grid--reverse">
-                <div class="about__media reveal-right">
-                    <img class="about__image" src="assets/cofounder.png" alt="Co-founder of Funatics" width="400" height="500" loading="lazy" onerror="this.onerror=null;this.src='assets/cofounder.svg';">
-                </div>
-                <div class="about__content reveal-left">
+        <section class="section section--alt" id="cofounder">
+            <div class="container about__grid about__grid--profile">
+                <figure class="about__media reveal-left">
+                    <picture>
+                        <source srcset="assets/cofounder.png" type="image/png">
+                        <img class="about__image" src="assets/cofounder.svg" alt="Luqman Hassan — Co-founder" width="280" height="350" loading="lazy">
+                    </picture>
+                </figure>
+                <div class="about__content reveal-right">
                     <span class="section__eyebrow">Co-founder</span>
                     <h2 class="section__title section__title--left">Scalable MERN Products</h2>
+                    <p class="about__name">Luqman Hassan</p>
                     <p class="about__role">Co-founder · MERN Stack Developer</p>
                     <p class="about__text">
                         A MERN Stack Developer specializing in building scalable, secure, and high-performance web applications using MongoDB, Express.js, React.js, and Node.js.
