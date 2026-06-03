@@ -10,12 +10,37 @@
     var yearEl = document.getElementById("year");
     if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
-    /* Mobile nav */
+    /* Mobile nav — menu is portaled to body so sticky header does not clip links */
     function initNav() {
+        var nav = document.querySelector(".nav");
         var toggle = document.querySelector(".nav__toggle");
         var links = document.querySelector(".nav__links");
         var backdrop = document.querySelector(".nav__backdrop");
-        if (!toggle || !links) return;
+        if (!toggle || !links || !nav) return;
+
+        var mobileMq = window.matchMedia("(max-width: 768px)");
+
+        function placeMenu() {
+            if (mobileMq.matches) {
+                if (links.parentElement !== document.body) {
+                    document.body.appendChild(links);
+                }
+            } else if (links.parentElement !== nav) {
+                nav.appendChild(links);
+                links.classList.remove("open");
+                toggle.classList.remove("open");
+                toggle.setAttribute("aria-expanded", "false");
+                document.body.classList.remove("nav-open");
+                if (backdrop) backdrop.classList.remove("visible");
+            }
+        }
+
+        placeMenu();
+        if (mobileMq.addEventListener) {
+            mobileMq.addEventListener("change", placeMenu);
+        } else {
+            mobileMq.addListener(placeMenu);
+        }
 
         function setOpen(open) {
             links.classList.toggle("open", open);

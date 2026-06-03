@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" role="img" aria-label="Muhammad Hurrara">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef4ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="500" fill="url(#bg)"/>
+  <circle cx="200" cy="190" r="72" fill="#0066ff" opacity="0.15"/>
+  <circle cx="200" cy="185" r="56" fill="#0066ff"/>
+  <text x="200" y="200" text-anchor="middle" fill="#fff" font-family="system-ui,sans-serif" font-size="42" font-weight="700">MH</text>
+  <text x="200" y="420" text-anchor="middle" fill="#0b1220" font-family="system-ui,sans-serif" font-size="18" font-weight="600">Muhammad Hurrara</text>
+  <text x="200" y="448" text-anchor="middle" fill="#64748b" font-family="system-ui,sans-serif" font-size="14">Founder · Funatics</text>
+</svg>
