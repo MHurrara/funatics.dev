@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Why .NET 8 + PostgreSQL is our default stack for business apps — Funatics blog.">
+    <title>Why .NET 8 + PostgreSQL — Funatics Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/funatics-logo.png" type="image/png">
+</head>
+<body data-page="blog">
+    <div id="site-header"></div>
+
+    <main>
+        <section class="page-hero">
+            <div class="container reveal">
+                <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><a href="blog.html">Blog</a><span>/</span><span>Article</span></nav>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <article class="article reveal">
+                    <img class="article__hero-img" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80" alt="" loading="lazy">
+                    <p class="article__meta">May 28, 2026 · .NET · 6 min read</p>
+                    <h1>Why .NET 8 + PostgreSQL is our default stack for business apps</h1>
+                    <p>When a client comes to Funatics with a new business application, we rarely start by debating frameworks for weeks. We start with constraints: how many users, what integrations, who maintains it in two years, and what regulatory boxes need checking. More often than not, the answer lands on .NET 8 on the backend and PostgreSQL on the data layer.</p>
+                    <p>This isn't dogma — we've shipped React frontends, Blazor interactive apps, and AI layers on top. But the core pairing gives us speed, safety, and a upgrade path that survives the jump from MVP to enterprise.</p>
+                    <h2>Performance without premature complexity</h2>
+                    <p>.NET 8's minimal APIs and improved JIT deliver strong throughput for typical business workloads — CRUD, reporting, background jobs — without needing a microservices maze on day one. PostgreSQL handles relational data, JSON columns, and full-text search in one engine, which keeps ops simple for small teams.</p>
+                    <h2>Type safety across the stack</h2>
+                    <p>C# catches an entire class of bugs at compile time. Combined with strongly typed DTOs and EF Core or Dapper, we reduce "works on my machine" surprises when multiple developers touch the same codebase.</p>
+                    <h2>From MVP to enterprise without a rewrite</h2>
+                    <p>The same solution structure that ships an MVP in six weeks — modular services, clear data access, permission checks in the database — scales to multi-module platforms. We've seen this firsthand on law firm and CRM systems where features accumulate but the foundation holds.</p>
+                    <p><a class="btn btn--primary" href="contact.html" style="margin-top:12px">Discuss your project</a></p>
+                </article>
+
+                <div class="section__head reveal" style="margin-top:64px">
+                    <h2 class="section__title">Related posts</h2>
+                </div>
+                <div class="blog__grid">
+                    <a class="blog-card reveal" href="blog-post.html">
+                        <img class="blog-card__img" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80" alt="" loading="lazy">
+                        <div class="blog-card__body"><p class="blog-card__date">May 24, 2026</p><h3>Adding AI without breaking trust</h3><p>RAG patterns and permission-aware assistants.</p></div>
+                    </a>
+                    <a class="blog-card reveal" href="blog-post.html">
+                        <img class="blog-card__img" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&q=80" alt="" loading="lazy">
+                        <div class="blog-card__body"><p class="blog-card__date">May 19, 2026</p><h3>Shipping an MVP in 6 weeks</h3><p>Scope discipline that survives growth.</p></div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/layout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

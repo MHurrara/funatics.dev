@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Web development">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eef4ff"/>
+      <stop offset="100%" stop-color="#ede9fe"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#1e3a5f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0066ff"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" rx="24" fill="url(#bg)"/>
+  <rect x="80" y="60" width="480" height="300" rx="16" fill="#fff" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="100" y="90" width="440" height="240" rx="10" fill="url(#screen)"/>
+  <rect x="120" y="120" width="120" height="8" rx="4" fill="#0066ff"/>
+  <rect x="120" y="140" width="200" height="6" rx="3" fill="#64748b"/>
+  <rect x="120" y="158" width="160" height="6" rx="3" fill="#475569"/>
+  <rect x="120" y="190" width="380" height="100" rx="8" fill="#1e293b" stroke="#334155"/>
+  <text x="140" y="222" fill="#93c5fd" font-family="monospace" font-size="14">&lt;div class="app"&gt;</text>
+  <text x="160" y="246" fill="#22c55e" font-family="monospace" font-size="14">  build()</text>
+  <text x="140" y="270" fill="#93c5fd" font-family="monospace" font-size="14">&lt;/div&gt;</text>
+  <circle cx="520" cy="130" r="28" fill="url(#accent)" opacity=".9"/>
+  <path d="M508 130l8 8 16-16" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <rect x="120" y="320" width="90" height="28" rx="14" fill="url(#accent)"/>
+  <rect x="230" y="320" width="70" height="28" rx="14" fill="#e0f2fe"/>
+  <rect x="320" y="320" width="100" height="28" rx="14" fill="#ede9fe"/>
+</svg>

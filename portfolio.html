@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Funatics portfolio — web apps, enterprise platforms, and AI projects.">
+    <title>Portfolio — Funatics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/funatics-logo.png" type="image/png">
+</head>
+<body data-page="portfolio">
+    <div id="site-header"></div>
+
+    <main>
+        <section class="page-hero">
+            <div class="container reveal">
+                <nav class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Portfolio</span></nav>
+                <h1 class="page-hero__title">Our Portfolio</h1>
+                <p class="page-hero__lead">Selected projects across web, enterprise, and AI — built to solve real problems.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="filter-tabs reveal">
+                    <button class="filter-tab active" type="button" data-filter="all">All</button>
+                    <button class="filter-tab" type="button" data-filter="web">Web</button>
+                    <button class="filter-tab" type="button" data-filter="enterprise">Enterprise</button>
+                    <button class="filter-tab" type="button" data-filter="ai">AI</button>
+                </div>
+
+                <div class="portfolio__grid">
+                    <article class="portfolio-card reveal reveal-stagger" data-category="enterprise">
+                        <div class="portfolio-card__media">
+                            <img class="portfolio-card__img" src="https://images.unsplash.com/photo-1589829545855-d5d09965932e?w=600&q=80" alt="Law firm system" loading="lazy">
+                        </div>
+                        <div class="portfolio-card__body">
+                            <span class="portfolio-card__tag">Enterprise · .NET</span>
+                            <h3>Law Firm Management System</h3>
+                            <p>Matters, clients, calendar, timesheets, financials, audit logs, and AI case assistant.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card reveal reveal-stagger" data-category="web">
+                        <div class="portfolio-card__media">
+                            <img class="portfolio-card__img" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&q=80" alt="Analytics dashboard" loading="lazy">
+                        </div>
+                        <div class="portfolio-card__body">
+                            <span class="portfolio-card__tag">Web · React</span>
+                            <h3>Business Analytics Dashboard</h3>
+                            <p>Real-time KPIs, role-based dashboards, and Excel/PDF exports.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card reveal reveal-stagger" data-category="ai">
+                        <div class="portfolio-card__media">
+                            <img class="portfolio-card__img" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80" alt="AI assistant" loading="lazy">
+                        </div>
+                        <div class="portfolio-card__body">
+                            <span class="portfolio-card__tag">AI · RAG</span>
+                            <h3>Document AI Assistant</h3>
+                            <p>Semantic search, cited answers, admin ingest, and user visibility controls.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card reveal reveal-stagger" data-category="web">
+                        <div class="portfolio-card__media">
+                            <img class="portfolio-card__img" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80" alt="Agency website" loading="lazy">
+                        </div>
+                        <div class="portfolio-card__body">
+                            <span class="portfolio-card__tag">Web · Frontend</span>
+                            <h3>Funatics Agency Website</h3>
+                            <p>Multi-page responsive site with animations, blog, and contact flows.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card reveal reveal-stagger" data-category="enterprise">
+                        <div class="portfolio-card__media">
+                            <img class="portfolio-card__img" src="https://images.unsplash.com/photo-1553877522-43269d4ea984?w=600&q=80" alt="CRM platform" loading="lazy">
+                        </div>
+                        <div class="portfolio-card__body">
+                            <span class="portfolio-card__tag">Enterprise · SaaS</span>
+                            <h3>Client &amp; Pipeline CRM</h3>
+                            <p>Marketing pipeline, lead tracking, and client relationship management.</p>
+                        </div>
+                    </article>
+                    <article class="portfolio-card reveal reveal-stagger" data-category="ai">
+                        <div class="portfolio-card__media">
+                            <img class="portfolio-card__img" src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=80" alt="Automation" loading="lazy">
+                        </div>
+                        <div class="portfolio-card__body">
+                            <span class="portfolio-card__tag">AI · Automation</span>
+                            <h3>Workflow Automation Suite</h3>
+                            <p>LLM-powered document processing and notification rules engine.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta-banner">
+            <div class="cta-banner__bg" aria-hidden="true"></div>
+            <div class="container reveal-scale">
+                <h2>Have a project in mind?</h2>
+                <p>Let's build something great together.</p>
+                <div class="cta-banner__actions"><a class="btn btn--white" href="contact.html">Start a project</a></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/layout.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Funatics — get a quote for web development, AI integration, or enterprise software.">
+    <title>Contact — Funatics</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/funatics-logo.png" type="image/png">
+</head>
+<body data-page="contact">
+    <div id="site-header"></div>
+
+    <main>
+        <section class="page-hero page-hero--rich" data-page-hero></section>
+
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="contact-cards reveal">
+                    <div class="contact-card reveal-scale"><div class="contact-card__icon">📍</div><h3>Location</h3><p>Islamabad, Pakistan</p></div>
+                    <div class="contact-card reveal-scale"><div class="contact-card__icon">✉️</div><h3>Email</h3><p><a href="mailto:hello@funatics.dev">hello@funatics.dev</a></p></div>
+                    <div class="contact-card reveal-scale"><div class="contact-card__icon">🔗</div><h3>LinkedIn</h3><p><a href="https://www.linkedin.com/in/muhammad-hurrara-198bab248" target="_blank" rel="noopener noreferrer">Muhammad Hurrara</a></p></div>
+                </div>
+
+                <div class="contact__grid">
+                    <div class="contact__info reveal-left">
+                        <h3>Let's talk about your project</h3>
+                        <p>Whether you need an MVP, a full platform rebuild, or AI integration — Funatics is ready to ship.</p>
+                        <ul class="contact__list">
+                            <li><span>⏱️</span><span>Response within 24 hours</span></li>
+                            <li><span>📞</span><span>Free discovery call for new projects</span></li>
+                            <li><span>🌍</span><span>Remote collaboration worldwide</span></li>
+                        </ul>
+                    </div>
+                    <form class="contact__form reveal-right" id="contact-form">
+                        <div class="field">
+                            <label for="name">Your name</label>
+                            <input id="name" name="name" type="text" required placeholder="Jane Doe" autocomplete="name">
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input id="email" name="email" type="email" required placeholder="you@company.com" autocomplete="email">
+                        </div>
+                        <div class="field">
+                            <label for="project">Project type</label>
+                            <select id="project" name="project" required>
+                                <option value="Web application">Web application</option>
+                                <option value="AI integration">AI integration</option>
+                                <option value="API / Backend">API / Backend</option>
+                                <option value="MVP / Startup">MVP / Startup</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="budget">Budget range (optional)</label>
+                            <select id="budget" name="budget">
+                                <option value="">Select a range</option>
+                                <option value="Under PKR 100k">Under PKR 100k</option>
+                                <option value="PKR 100k – 300k">PKR 100k – 300k</option>
+                                <option value="PKR 300k – 700k">PKR 300k – 700k</option>
+                                <option value="PKR 700k+">PKR 700k+</option>
+                                <option value="Not sure yet">Not sure yet</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="message">Project details</label>
+                            <textarea id="message" name="message" required placeholder="Tell us about your idea, timeline, and budget…"></textarea>
+                        </div>
+                        <button class="btn btn--primary btn--magnetic" type="submit" style="width:100%">Send inquiry</button>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section--gray">
+            <div class="container">
+                <div class="section__head reveal">
+                    <span class="section__eyebrow">FAQ</span>
+                    <h2 class="section__title">Before you reach out</h2>
+                </div>
+                <div class="faq__list reveal">
+                    <div class="faq__item"><button class="faq__question" type="button">What should I include in my message?</button><div class="faq__answer"><p>A brief description of the problem, target users, desired timeline, and budget range helps us respond with a useful next step.</p></div></div>
+                    <div class="faq__item"><button class="faq__question" type="button">Do you sign NDAs?</button><div class="faq__answer"><p>Yes — we're happy to sign an NDA before discussing sensitive project details.</p></div></div>
+                    <div class="faq__item"><button class="faq__question" type="button">What's your pricing model?</button><div class="faq__answer"><p>Fixed-scope quotes for well-defined projects; hourly or sprint-based for evolving work. We'll recommend the best fit after discovery.</p></div></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script src="js/layout.js"></script>
+    <script src="js/page-hero.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

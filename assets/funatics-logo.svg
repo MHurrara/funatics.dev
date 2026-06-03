@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" fill="none" role="img" aria-label="Funatics">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+  </defs>
+  <!-- Icon mark -->
+  <rect x="2" y="4" width="40" height="40" rx="10" fill="url(#fg)"/>
+  <path d="M14 14h14v4H18v6h8v4H18v6h10v4H14V14z" fill="#fff"/>
+  <circle cx="32" cy="12" r="4" fill="#60A5FA"/>
+  <!-- Wordmark -->
+  <text x="52" y="32" font-family="Poppins, Segoe UI, sans-serif" font-size="26" font-weight="700" fill="#0F172A">Funatics</text>
+</svg>
